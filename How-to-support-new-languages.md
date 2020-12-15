@@ -1,4 +1,3 @@
-# How to support new languages
 Have you ever wanted to support a language that isn't yet supported?
 This plugin supports 100% message localization and you can easily add supported languages.
 You don't need to understand and edit the source code.
