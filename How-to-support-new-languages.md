@@ -26,3 +26,8 @@ The method for adding a locale file is explained below.
 ## Open the pull-request
 ![](https://user-images.githubusercontent.com/38120936/102205226-3a970580-3f0e-11eb-8656-7c5bdcfe7ac9.png)
 ![](https://user-images.githubusercontent.com/38120936/102205215-3834ab80-3f0e-11eb-8dc0-4b66aacf25de.png)
+
+If you are in a hurry, you can download the phar from the Poggit CI page below.
+[https://poggit.pmmp.io/ci/pjz9n-pm-pl/Mission/~](https://poggit.pmmp.io/ci/pjz9n-pm-pl/Mission/~)
+![screenshot_20210419_173209](https://user-images.githubusercontent.com/38120936/115206440-8f08f680-a135-11eb-84c6-303f2b902a32.png)
+
